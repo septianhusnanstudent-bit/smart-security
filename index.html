@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Security Monitoring</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- LANDING PAGE / HOME -->
+    <section class="landing-page" id="landingPage">
+        <header class="landing-nav">
+            <a class="landing-brand" href="#home" data-landing-page="home"><span class="brand-mark"><i data-lucide="shield-check"></i><b></b></span> SMART SECURITY</a>
+            <nav aria-label="Navigasi landing page">
+                <button class="landing-nav-link active" data-landing-page="home">Home</button>
+                <button class="landing-nav-link" data-landing-page="about">About IoT</button>
+                <button class="landing-nav-link" data-landing-page="components">Components</button>
+            </nav>
+            <button class="button button-dark" id="navDashboardButton">Open Dashboard <i data-lucide="arrow-up-right"></i></button>
+        </header>
+
+        <main class="landing-main" id="home">
+            <section class="hero-section landing-view active" id="landing-home">
+                <div class="hero-copy">
+                    <span class="hero-kicker"><span class="pulse-dot"></span> INTERNET OF THINGS SECURITY SYSTEM</span>
+                    <h1>Smarter Security.<br><span>Connected Protection.</span></h1>
+                    <p>Sistem pemantauan keamanan berbasis IoT yang menggabungkan sensor gerak dan suara untuk membantu mendeteksi aktivitas di sekitar secara lebih responsif.</p>
+                    <div class="hero-actions">
+                        <button class="button button-lime" id="heroDashboardButton">View Dashboard <i data-lucide="arrow-up-right"></i></button>
+                        <button class="text-link" data-landing-page="about">Explore the system <i data-lucide="arrow-right"></i></button>
+                    </div>
+                    <div class="hero-points">
+                        <span><i data-lucide="wifi"></i> IoT Connectivity</span>
+                        <span><i data-lucide="activity"></i> Sensor Monitoring</span>
+                        <span><i data-lucide="database"></i> Cloud Database</span>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-glow"></div>
+                    <img src="iot-components.png" alt="ESP32, sensor PIR, sensor suara KY-038, dan buzzer" class="iot-hero-image">
+                    <span class="floating-tag tag-esp"><i data-lucide="cpu"></i> ESP32 Controller</span>
+                    <span class="floating-tag tag-pir"><i data-lucide="scan-eye"></i> Motion Sensor</span>
+                    <span class="floating-tag tag-sound"><i data-lucide="audio-lines"></i> Sound Sensor</span>
+                </div>
+                <div class="hero-bottom-note">DESIGNED FOR REAL-TIME SECURITY AWARENESS <span>●</span> ESP32 + SUPABASE</div>
+            </section>
+
+            <section class="intro-section landing-view" id="landing-about">
+                <div class="intro-heading">
+                    <span class="eyebrow">ABOUT THE PROJECT</span>
+                    <h2>Technology that helps<br>you stay <span>aware.</span></h2>
+                    <p>Smart Security Monitoring mengintegrasikan perangkat keras dan layanan cloud untuk membaca, menyimpan, dan menampilkan informasi keamanan dalam satu sistem.</p>
+                    <button class="button button-dark view-next" data-landing-page="components">Explore Components <i data-lucide="arrow-right"></i></button>
+                </div>
+                <div class="feature-grid">
+                    <article class="feature-card feature-card-white"><span class="feature-icon"><i data-lucide="scan-eye"></i></span><span class="feature-label">01 / DETECTION</span><h3>Dual Sensor Detection</h3><p>Sensor PIR membaca indikasi gerakan, sementara KY-038 membaca tingkat suara di lingkungan sekitar.</p></article>
+                    <article class="feature-card feature-card-lime"><span class="feature-icon"><i data-lucide="brain-circuit"></i></span><span class="feature-label">02 / PROCESSING</span><h3>ESP32 Controller</h3><p>ESP32 mengolah pembacaan sensor dan menjalankan mekanisme konfirmasi sebelum alarm diaktifkan.</p></article>
+                    <article class="feature-card feature-card-dark"><span class="feature-icon"><i data-lucide="cloud"></i></span><span class="feature-label">03 / CONNECTIVITY</span><h3>Cloud Monitoring</h3><p>Data dikirim ke Supabase agar dapat dipantau melalui dashboard dan ditelusuri sebagai riwayat aktivitas.</p></article>
+                </div>
+            </section>
+
+            <section class="components-section landing-view" id="landing-components">
+                <div class="components-copy"><span class="eyebrow">THE IOT COMPONENTS</span><h2>Meet the devices<br>behind the system.</h2><p>Setiap komponen memiliki peran berbeda dan saling terhubung untuk mendukung proses pemantauan keamanan.</p><div class="components-actions"><button class="button button-outline" data-landing-page="about"><i data-lucide="arrow-left"></i> About IoT</button><button class="button button-dark" id="componentsDashboardButton">Explore Monitoring <i data-lucide="arrow-up-right"></i></button></div></div>
+                <div class="component-list">
+                    <article><span class="component-number">01</span><div><h3>ESP32</h3><p>Mikrokontroler utama yang memproses data sensor dan menghubungkan perangkat ke jaringan Wi-Fi.</p></div><i data-lucide="cpu"></i></article>
+                    <article><span class="component-number">02</span><div><h3>PIR Motion Sensor</h3><p>Mendeteksi perubahan radiasi inframerah yang mengindikasikan adanya gerakan.</p></div><i data-lucide="scan-eye"></i></article>
+                    <article><span class="component-number">03</span><div><h3>KY-038 Sound Sensor</h3><p>Membaca tingkat amplitudo suara sebagai salah satu masukan konfirmasi sistem.</p></div><i data-lucide="audio-lines"></i></article>
+                    <article><span class="component-number">04</span><div><h3>Buzzer Alarm</h3><p>Memberikan peringatan suara ketika kondisi bahaya telah dikonfirmasi oleh sistem.</p></div><i data-lucide="bell-ring"></i></article>
+                </div>
+            </section>
+
+            <section class="landing-cta landing-view" id="landing-cta">
+                <div><span class="eyebrow">READY TO MONITOR?</span><h2>See what your system<br>is detecting.</h2><p>Buka dashboard untuk melihat pembacaan sensor dan riwayat aktivitas terbaru.</p></div>
+                <button class="button button-lime" id="bottomDashboardButton">Go to Dashboard <i data-lucide="arrow-up-right"></i></button>
+            </section>
+            <footer class="landing-footer"><button class="footer-home" data-landing-page="home">← Back to Home</button><strong>SMART SECURITY</strong><span>IoT-Based Security Monitoring System</span><span>ESP32 · PIR · KY-038 · Supabase</span></footer>
+        </main>
+    </section>
+
+    <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="app-brand-mark"><i data-lucide="shield-check"></i><b></b></span>
+            <span>SMART SECURITY</span>
+        </div>
+
+        <nav aria-label="Navigasi utama">
+            <button class="nav-link" data-home="true"><i data-lucide="house"></i><span>Home</span></button>
+            <button class="nav-link active" data-page="dashboard">
+                <i data-lucide="layout-dashboard"></i><span>Dashboard</span>
+            </button>
+            <button class="nav-link" data-page="monitoring">
+                <i data-lucide="activity"></i><span>Monitoring</span>
+            </button>
+            <button class="nav-link" data-page="logs">
+                <i data-lucide="clipboard-list"></i><span>Security Logs</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <span class="connection-dot" id="sidebarConnectionDot"></span>
+            <span>ESP32 IoT System</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">ESP32 • SUPABASE</p>
+                <h1 id="pageTitle">Security Dashboard</h1>
+                <p id="pageDescription">Ringkasan kondisi sistem keamanan.</p>
+            </div>
+            <div class="device-status">
+                <span class="connection-dot" id="headerConnectionDot"></span>
+                <span id="connectionStatus">Memeriksa koneksi...</span>
+            </div>
+        </header>
+
+        <!-- DASHBOARD -->
+        <section class="page-section active" id="page-dashboard">
+            <section class="welcome">
+                <div>
+                    <h2>System Overview</h2>
+                    <p>Pantau kondisi keamanan dan pembacaan sensor terbaru.</p>
+                </div>
+                <div class="device-info">
+                    <i data-lucide="cpu"></i>
+                    <span>ESP32 - esp32-01</span>
+                </div>
+            </section>
+
+            <section class="dashboard-metrics" aria-label="Ringkasan data terbaru">
+                <article class="metric-card metric-primary">
+                    <div class="metric-top"><span>DATA TERBARU</span><i data-lucide="database"></i></div>
+                    <strong id="metricTotal">--</strong>
+                    <small>Baris dari 20 data terbaru</small>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>GERAKAN</span><i data-lucide="scan-eye"></i></div>
+                    <strong id="metricMotion">--</strong>
+                    <small>Deteksi gerakan</small>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>SUARA</span><i data-lucide="audio-lines"></i></div>
+                    <strong id="metricSound">--</strong>
+                    <small>Deteksi suara</small>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>ALARM AKTIF</span><i data-lucide="bell-ring"></i></div>
+                    <strong id="metricAlarm">--</strong>
+                    <small>Catatan alarm aktif</small>
+                </article>
+                <article class="metric-card">
+                    <div class="metric-top"><span>KONFIRMASI</span><i data-lucide="shield-check"></i></div>
+                    <strong id="metricConfirm">--</strong>
+                    <small>Bahaya terkonfirmasi</small>
+                </article>
+            </section>
+
+            <section class="security-status">
+                <div class="section-heading">
+                    <h2>Security Status</h2>
+                    <span>Kondisi terbaru</span>
+                </div>
+                <div class="status-panel status-safe" id="securityPanel">
+                    <div class="status-icon"><i data-lucide="shield-check"></i></div>
+                    <div>
+                        <p>Current Security Status</p>
+                        <h2 id="securityStatus">MENUNGGU DATA</h2>
+                        <span id="lastUpdate">Belum ada data diterima</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sensor-section">
+                <div class="section-heading">
+                    <h2>Sensor Summary</h2>
+                    <span>Data pembacaan terbaru</span>
+                </div>
+                <div class="sensor-grid">
+                    <article class="sensor-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="scan-eye"></i></span><span class="card-label">PIR SENSOR</span></div>
+                        <h3 id="pirValue">--</h3><p id="pirStatus">Menunggu data</p>
+                    </article>
+                    <article class="sensor-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="audio-lines"></i></span><span class="card-label">SOUND SENSOR</span></div>
+                        <h3 id="soundValue">--</h3><p id="soundStatus">Menunggu data</p>
+                    </article>
+                    <article class="sensor-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="volume-2"></i></span><span class="card-label">BUZZER</span></div>
+                        <h3 id="buzzerValue">--</h3><p id="buzzerStatus">Menunggu data</p>
+                    </article>
+                    <article class="sensor-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="shield-alert"></i></span><span class="card-label">CONFIRMATION</span></div>
+                        <h3 id="confirmValue">--</h3><p id="confirmStatus">Menunggu data</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="dashboard-analytics">
+                <section class="chart-section analytics-main">
+                    <div class="section-heading">
+                        <div><h2>Sensor Activity</h2><p class="section-subtitle">Perubahan nilai sensor dari data terbaru</p></div>
+                        <span class="data-chip">20 data terakhir</span>
+                    </div>
+                    <div class="chart-card"><canvas id="activityChart"></canvas></div>
+                </section>
+                <div class="analytics-side">
+                    <section class="insight-card">
+                        <div class="section-heading"><div><h2>Security Distribution</h2><p class="section-subtitle">Berdasarkan status pada data terbaru</p></div></div>
+                        <div class="distribution-wrap">
+                            <div class="distribution-chart"><canvas id="eventChart"></canvas></div>
+                            <div class="distribution-legend" id="eventLegend"><span class="empty-hint">Menunggu data Supabase...</span></div>
+                        </div>
+                    </section>
+                    <section class="insight-card recent-card">
+                        <div class="section-heading"><div><h2>Recent Activity</h2><p class="section-subtitle">Lima catatan paling baru</p></div><span class="live-pill"><i></i> LIVE</span></div>
+                        <div class="recent-event-list" id="recentEvents"><p class="empty-hint">Menunggu data Supabase...</p></div>
+                    </section>
+                </div>
+            </section>
+        </section>
+
+        <!-- MONITORING -->
+        <section class="page-section" id="page-monitoring" hidden>
+            <section class="welcome">
+                <div>
+                    <h2>Live Sensor Monitoring</h2>
+                    <p>Pemantauan lebih rinci berdasarkan data terakhir yang diterima dari ESP32.</p>
+                </div>
+                <div class="live-indicator"><span class="connection-dot"></span> Auto refresh: 3 detik</div>
+            </section>
+
+            <section class="monitor-status-card">
+                <div>
+                    <p class="eyebrow">STATUS KEAMANAN SAAT INI</p>
+                    <h2 id="monitorSecurityStatus">MENUNGGU DATA</h2>
+                    <p id="monitorLastUpdate">Belum ada pembaruan</p>
+                </div>
+                <span class="monitor-shield"><i data-lucide="shield-check"></i></span>
+            </section>
+
+            <section class="sensor-section">
+                <div class="section-heading">
+                    <h2>Detail Sensor</h2>
+                    <span>Nilai dan interpretasi sensor</span>
+                </div>
+                <div class="sensor-grid">
+                    <article class="sensor-card detail-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="scan-eye"></i></span><span class="card-label">PIR / GERAKAN</span></div>
+                        <h3 id="monitorPir">--</h3><p id="monitorPirStatus">Menunggu data</p>
+                        <div class="detail-note">Membaca indikasi gerakan dari sensor PIR.</div>
+                    </article>
+                    <article class="sensor-card detail-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="audio-lines"></i></span><span class="card-label">KY-038 / SUARA</span></div>
+                        <h3 id="monitorSound">--</h3><p id="monitorSoundStatus">Menunggu data</p>
+                        <div class="detail-note">Nilai amplitudo suara yang dikirim ESP32.</div>
+                    </article>
+                    <article class="sensor-card detail-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="volume-2"></i></span><span class="card-label">ALARM BUZZER</span></div>
+                        <h3 id="monitorBuzzer">--</h3><p id="monitorBuzzerStatus">Menunggu data</p>
+                        <div class="detail-note">Menunjukkan kondisi keluaran alarm.</div>
+                    </article>
+                    <article class="sensor-card detail-card">
+                        <div class="card-top"><span class="sensor-icon"><i data-lucide="shield-alert"></i></span><span class="card-label">KONFIRMASI</span></div>
+                        <h3 id="monitorConfirm">--</h3><p id="monitorConfirmStatus">Menunggu data</p>
+                        <div class="detail-note">Status konfirmasi kondisi bahaya dari sistem.</div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="chart-section">
+                <div class="section-heading">
+                    <h2>Live Sensor Trend</h2>
+                    <span>Perubahan pembacaan terakhir</span>
+                </div>
+                <div class="chart-card"><canvas id="monitorChart"></canvas></div>
+            </section>
+        </section>
+
+        <!-- SECURITY LOGS -->
+        <section class="page-section" id="page-logs" hidden>
+            <section class="welcome">
+                <div>
+                    <h2>Security Logs</h2>
+                    <p>Riwayat data sensor dan status keamanan yang tersimpan di Supabase.</p>
+                </div>
+                <div class="device-info"><i data-lucide="database"></i><span>log_keamanan</span></div>
+            </section>
+
+            <section class="logs-section">
+                <div class="section-heading">
+                    <h2>Riwayat Aktivitas</h2>
+                    <span id="logCount">0 data</span>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr><th>Waktu</th><th>PIR</th><th>Gerakan</th><th>Amplitudo Suara</th><th>Suara</th><th>Status</th><th>Buzzer</th><th>Konfirmasi</th></tr>
+                        </thead>
+                        <tbody id="logsTable">
+                            <tr><td colspan="8" class="empty-state">Menunggu data dari Supabase...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </section>
+
+        <footer>Smart Security Monitoring System | ESP32 + Supabase</footer>
+    </main>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
